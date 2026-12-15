@@ -103,6 +103,15 @@ Il se trouve que, dans votre organisation, vous travaillez principalement aux d√
 
 **4.** Lister les contexts utilisateurs et positionnez vous d√©sormais dans le namespace `dev` puis revenez dans `default` 
 
+<details><summary>Correction</summary>
+
+```bash
+k config get-contexts
+k config use-context <NOM_DU_CONTEXT>
+```
+
+</details>
+
 ---
 
 ## Partie 2 : Exploration du Control Plane (Architecture)
